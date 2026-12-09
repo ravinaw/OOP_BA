@@ -1,0 +1,8 @@
+*Zone.Identifier
+build/
+*.o
+*.d
+*.obj
+*.exe
+.vscode/
+.idea/
