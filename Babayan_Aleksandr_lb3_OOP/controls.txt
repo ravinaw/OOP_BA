@@ -1,0 +1,16 @@
+w=MoveUp
+s=MoveDown
+a=MoveLeft
+d=MoveRight
+i=ShowStats
+x=Skip
+r=ResistanceMap
+q=Quit
+h=UseHeal
+t=UseTeleport
+f=UseRangedStrike
+e=UseAreaStrike
+m=SwitchMode
+v=Save
+l=Load
+b=Menu
